@@ -347,7 +347,7 @@ Read the status output carefully. You should see something like:
     Process: 4876 ExecStart=/opt/clippy/venv/bin/uvicorm api.main:app --host 0.0.0.0 --port 8000 (code=exited, status=203/EXEC)
 ```
 
-Find the **exact code** (`status=203/EXEC`) and look it up: `man systemd.exec`, then type `/Process exit codes` and Enter.
+Find the **exact code** (`status=203/EXEC`) and look it up: `man systemd.exec`, then type `/PROCESS EXIT CODES` and press Enter. Use capitals: the man page prints its section titles in capitals, and the search is case-sensitive. Then type `/203` and Enter to jump to your code (`n` goes to the next match).
 
 > [!WARNING]
 > **Break it**
